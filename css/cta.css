@@ -8,10 +8,22 @@
 .cta h2 {
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   font-weight: 800;
-  max-width: 20ch;
+  max-width: 24ch;
   margin: 0 auto 1rem;
 }
 .cta p {
   opacity: 0.85;
   margin-bottom: 2rem;
+}
+.cta .cta__alt {
+  margin: 1.25rem 0 0;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+.cta__alt a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.cta__alt a:hover {
+  color: var(--accent);
 }

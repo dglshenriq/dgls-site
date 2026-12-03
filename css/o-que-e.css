@@ -82,6 +82,26 @@
   color: #1d2a9a;
 }
 
+.oque__closing {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding: 2rem;
+  border-radius: 14px;
+  background: var(--primary);
+  color: var(--secondary);
+}
+.oque__closing p {
+  max-width: 52ch;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.oque__closing .btn {
+  flex-shrink: 0;
+}
+
 @media (max-width: 860px) {
   .oque__compare,
   .oque__reasons {
@@ -89,5 +109,14 @@
   }
   .oque__reasons {
     gap: 2rem;
+  }
+  .oque__closing {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  .oque__closing p {
+    max-width: none;
   }
 }

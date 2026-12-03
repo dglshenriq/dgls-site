@@ -1,12 +1,16 @@
 const toggle = document.querySelector('.header__toggle');
 const nav = document.querySelector('.header__nav');
-toggle.addEventListener('click', () => {
-  const open = nav.classList.toggle('is-open');
+
+function setMenu(open) {
+  nav.classList.toggle('is-open', open);
   toggle.setAttribute('aria-expanded', open);
+  toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
+
+toggle.addEventListener('click', () => {
+  setMenu(!nav.classList.contains('is-open'));
 });
+
 nav.addEventListener('click', e => {
-  if (e.target.tagName === 'A') {
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }
+  if (e.target.closest('a')) setMenu(false);
 });
