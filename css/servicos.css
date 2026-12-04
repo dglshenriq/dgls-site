@@ -1,6 +1,6 @@
 .servicos__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
 }
 .servicos__grid article {
@@ -19,4 +19,9 @@
 }
 .servicos__grid p {
   opacity: 0.8;
+}
+@media (max-width: 760px) {
+  .servicos__grid {
+    grid-template-columns: 1fr;
+  }
 }
